@@ -342,21 +342,14 @@ html{scroll-padding-top:86px}
 }
 @media(max-width:350px){.lk-path-list{grid-template-columns:1fr}.lk-control-top{align-items:flex-start}.lk-control-top label{max-width:120px}.lk-numwrap{max-width:143px}}
 </style>
+<style id="lk-no-floating-cta">.float-cta{display:none!important}@media(max-width:1119px){body{padding-bottom:0!important}}</style>
 </head>
 <body>
 <script>document.documentElement.className+=' js';</script>
 <div class="glow"><div class="g1"></div><div class="g2"></div></div>
 
 <!-- ═════ ① 懸浮按鈕：電腦版右側卡片、手機版底部按鈕。滑到最下面「關於我」時自動收起 ═════ -->
-<div class="float-cta" id="float-cta">
-  <a class="fc-pill" href="https://lin.ee/SzQpuMQ" target="_blank" rel="noopener">了解我的財商陪跑 <span class="ar">→</span></a>
-  <div class="fc-card">
-    <div class="k">NEXT STEP</div>
-    <h4>財務健檢只是第一步<br><span class="g">下一步，找到適合自己的改善方向。</span></h4>
-    <p>如果你整理完財務，還是不知道該從哪裡開始，可以進一步了解我的財商陪跑。</p>
-    <a href="https://lin.ee/SzQpuMQ" target="_blank" rel="noopener">了解我的財商陪跑</a>
-  </div>
-</div>
+
 
 <div class="lk-topbar"><div class="lk-nav-inner"><a class="lk-brand" href="#home"><span class="lk-brandmark">凱</span>林凱 <span style="font-size:11px;color:#9c7a4b;font-weight:500">家庭財務</span></a><button class="lk-menubtn" type="button" id="lk-menu" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="lk-links">☰</button><nav class="lk-navlinks" id="lk-links" aria-label="網站主要導覽"><a href="#problems">財務主題</a><a href="#lk-quick">收支快算</a><a href="#lk-guide">找到下一步</a><a href="#all">免費工具</a><a class="lk-line" href="https://lin.ee/SzQpuMQ" target="_blank" rel="noopener">LINE 財商陪跑 ↗</a></nav></div></div>
 <div class="wrap">
@@ -374,9 +367,9 @@ html{scroll-padding-top:86px}
 <button type="button" class="lk-tab" id="lk-tab-debt" role="tab" aria-controls="lk-panel-debt" aria-selected="false" tabindex="-1" data-lk-tab="debt">🧾 負債</button>
 <button type="button" class="lk-tab" id="lk-tab-asset" role="tab" aria-controls="lk-panel-asset" aria-selected="false" tabindex="-1" data-lk-tab="asset">🌱 資產</button></div>
 <div id="lk-panel-cash" role="tabpanel" aria-labelledby="lk-tab-cash" class="lk-topic" data-lk-panel="cash"><div><h3>薪水進來了，為什麼留不下來？</h3><p>先搞清楚，每個月真正能運用的錢有多少。</p><ul><li>把生活費與貸款還款分開看</li><li>找出每月結餘與不固定開銷</li><li>確認緊急預備金是否足夠</li></ul><a href="personal-finance-checkup.html">開啟免費財務健檢 →</a></div><div class="lk-topic-art" aria-hidden="true">💸</div></div>
-<div id="lk-panel-house" role="tabpanel" aria-labelledby="lk-tab-house" class="lk-topic" data-lk-panel="house" hidden><div><h3>房貸繳得起，卻讓一家人很緊？</h3><p>除了利率，也要一起看月付、剩餘年限、總利息和預備金。</p><ul><li>先確認目前房貸餘額與月付</li><li>再比較調整年限或轉貸的成本</li><li>留意寬限期後的還款壓力</li></ul><div class="lk-topic-notice">房貸專用工具：規劃中</div><a href="#lk-quick">先試算每月現金流 →</a></div><div class="lk-topic-art" aria-hidden="true">🏠</div></div>
-<div id="lk-panel-debt" role="tabpanel" aria-labelledby="lk-tab-debt" class="lk-topic" data-lk-panel="debt" hidden><div><h3>好幾筆貸款，到底先處理哪一筆？</h3><p>整理本金、年利率與每月還款，才知道真正的壓力在哪。</p><ul><li>先確認高利率負債</li><li>避免只看月付低，就忽略總成本</li><li>先顧基本生活費與必要還款</li></ul><a href="personal-finance-checkup.html">整理我的負債資料 →</a></div><div class="lk-topic-art" aria-hidden="true">🧾</div></div>
-<div id="lk-panel-asset" role="tabpanel" aria-labelledby="lk-tab-asset" class="lk-topic" data-lk-panel="asset" hidden><div><h3>想存錢、投資，也想照顧家庭？</h3><p>真正有用的資產配置，需要配合你的現金流與風險承受能力。</p><ul><li>先建立可動用的預備金</li><li>不要把房屋淨值當作可立即花用的現金</li><li>確定長期目標與資金期限</li></ul><a href="personal-finance-checkup.html">先盤點我的資產 →</a></div><div class="lk-topic-art" aria-hidden="true">🌱</div></div>
+<div id="lk-panel-house" role="tabpanel" aria-labelledby="lk-tab-house" class="lk-topic" data-lk-panel="house" hidden><div><h3>房貸繳得起，卻讓一家人很緊？</h3><p>除了利率，也要一起看月付、剩餘年限、總利息和預備金。</p><ul><li>先確認目前房貸餘額與月付</li><li>再比較調整年限或轉貸的成本</li><li>留意寬限期後的還款壓力</li></ul><a href="mortgage-scenario-calculator.html">開啟房貸月付試算 →</a></div><div class="lk-topic-art" aria-hidden="true">🏠</div></div>
+<div id="lk-panel-debt" role="tabpanel" aria-labelledby="lk-tab-debt" class="lk-topic" data-lk-panel="debt" hidden><div><h3>好幾筆貸款，到底先處理哪一筆？</h3><p>整理本金、年利率與每月還款，才知道真正的壓力在哪。</p><ul><li>先確認高利率負債</li><li>避免只看月付低，就忽略總成本</li><li>先顧基本生活費與必要還款</li></ul><a href="debt-repayment-planner.html">開啟債務順序試算 →</a></div><div class="lk-topic-art" aria-hidden="true">🧾</div></div>
+<div id="lk-panel-asset" role="tabpanel" aria-labelledby="lk-tab-asset" class="lk-topic" data-lk-panel="asset" hidden><div><h3>想存錢、投資，也想照顧家庭？</h3><p>真正有用的資產配置，需要配合你的現金流與風險承受能力。</p><ul><li>先建立可動用的預備金</li><li>不要把房屋淨值當作可立即花用的現金</li><li>確定長期目標與資金期限</li></ul><a href="emergency-fund-planner.html">開啟預備金試算 →</a></div><div class="lk-topic-art" aria-hidden="true">🌱</div></div>
 </section><section class="rich-section fade" id="lk-quick"><span class="rich-tag">LIVE CALCULATOR · 每月現金流快算</span><h2>數字自己拉一拉，<em>每月剩多少立刻看。</em></h2><p>這不是銀行審核，也不是投資建議。輸入你自己的數字，先看每個月的基本現金流。</p>
 <div class="lk-dashboard"><div class="lk-calc-inputs">
 <div class="lk-control"><div class="lk-control-top"><label for="lk-income">每月家庭實際收入</label><div class="lk-numwrap"><span>NT$</span><input type="number" id="lk-income" value="" min="0" max="999999999" inputmode="decimal" placeholder="輸入" aria-label="每月家庭實際收入"></div></div><input class="lk-range" id="lk-income-range" type="range" min="0" max="300000" step="1000" value="0" aria-label="拖曳調整每月家庭收入"><div class="lk-range-scale"><span>0</span><span>300,000 元</span></div></div>
@@ -407,8 +400,11 @@ html{scroll-padding-top:86px}
     <h2>我整理的資源</h2>
     <div class="cards">
       <!-- 卡片開始 -->
-      <a class="card" href="personal-finance-checkup.html"><div class="t">個人財務健檢表｜努力賺錢卻存不到錢？先做一次財務健檢</div><div class="d">直接填寫收入、支出、負債及資產，自動計算月結餘與淨資產，找出改善方向。</div></a>
-      <!-- 卡片結束 -->
+<a class="card" href="emergency-fund-planner.html"><div class="t">🌱 緊急預備金與存錢目標試算</div><div class="d">輸入家庭必要支出與可動用預備金，計算能支撐幾個月、距離目標還差多少。</div></a>
+<a class="card" href="debt-repayment-planner.html"><div class="t">🧾 債務還款順序試算</div><div class="d">整理每筆債務本金與利率，試算高利率優先、小額優先的還款時間與總利息。</div></a>
+<a class="card" href="mortgage-scenario-calculator.html"><div class="t">🏠 房貸月付與轉貸情境比較</div><div class="d">比較兩組房貸條件下的每月還款、剩餘利息、手續費與總成本。</div></a>
+<a class="card" href="personal-finance-checkup.html"><div class="t">💸 個人財務健檢表</div><div class="d">直接填寫收入、支出、負債及資產，自動計算每月結餘、淨資產與預備金。</div></a>
+<!-- 卡片結束 -->
     </div>
   </section>
 
@@ -573,7 +569,7 @@ setTimeout(function(){ document.querySelectorAll('.fade').forEach(function(el){ 
       while(area.firstChild)area.removeChild(area.firstChild);
       var title=document.createElement('strong');title.textContent=data[0];
       var p=document.createElement('p');p.textContent=data[1];
-      var a=document.createElement('a');a.href='personal-finance-checkup.html';a.textContent='開啟免費財務健檢 →';
+      var a=document.createElement('a');a.href=({cash:"personal-finance-checkup.html",house:"mortgage-scenario-calculator.html",debt:"debt-repayment-planner.html",asset:"emergency-fund-planner.html"})[key];a.textContent=({cash:"開啟財務健檢 →",house:"開啟房貸月付比較 →",debt:"開啟債務順序試算 →",asset:"開啟預備金試算 →"})[key];
       area.appendChild(title);area.appendChild(p);area.appendChild(a);
     });
   });
